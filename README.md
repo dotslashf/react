@@ -70,7 +70,7 @@ function UpgradeButton() {
 
 | Prop | Type | Default | Description |
 | :--- | :--- | :--- | :--- |
-| `websiteId` | `string` | required | Website UUID from the Relay dashboard |
+| `websiteId` | `string` | required | Website UUID from the DotRelay dashboard |
 | `host` | `string` | `window.location.origin` | Worker origin or full ingestion endpoint |
 | `domains` | `string` | — | Comma-separated hostname allowlist |
 | `respectDNT` | `boolean` | `false` | Honor browser DNT and GPC |
